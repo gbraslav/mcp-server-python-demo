@@ -129,4 +129,5 @@ def get_count() -> str:
         s += str(i) + "\n"
 
     invocation_count[7] += 1
+    # also counting invocations of get_count
     return s
